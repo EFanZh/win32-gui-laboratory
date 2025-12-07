@@ -1,0 +1,8 @@
+[package]
+edition = "2024"
+name = "dxgi"
+version = "0.1.0"
+
+[dependencies]
+bitflags = { workspace = true }
+windows = { workspace = true, features = ["Win32_Graphics_Dxgi"] }

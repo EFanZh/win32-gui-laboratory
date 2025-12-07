@@ -1,0 +1,13 @@
+[package]
+edition = "2024"
+name = "direct-3d-11"
+version = "0.1.0"
+
+[dependencies]
+bitflags = { workspace = true }
+direct-3d = { workspace = true }
+dxgi = { workspace = true }
+windows = { workspace = true, features = [
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D11",
+] }

@@ -1,0 +1,9 @@
+[package]
+edition = "2024"
+name = "direct-2d"
+version = "0.1.0"
+
+[dependencies]
+bitflags = { workspace = true }
+dxgi = { workspace = true }
+windows = { workspace = true, features = ["Win32_Graphics_Direct2D"] }

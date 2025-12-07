@@ -1,0 +1,7 @@
+[package]
+edition = "2024"
+name = "direct-3d"
+version = "0.1.0"
+
+[dependencies]
+windows = { workspace = true, features = ["Win32_Graphics_Direct3D"] }

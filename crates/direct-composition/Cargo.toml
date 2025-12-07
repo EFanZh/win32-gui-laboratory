@@ -1,0 +1,9 @@
+[package]
+edition = "2024"
+name = "direct-composition"
+version = "0.1.0"
+
+[dependencies]
+direct-2d = { workspace = true }
+dxgi = { workspace = true }
+windows = { workspace = true, features = ["Win32_Graphics_DirectComposition"] }

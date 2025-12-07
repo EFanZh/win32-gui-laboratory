@@ -1,0 +1,43 @@
+[package]
+edition = "2024"
+name = "win32-gui-laboratory"
+version = "0.1.0"
+
+
+[dependencies]
+cwstr = { workspace = true }
+direct-2d = { workspace = true }
+direct-3d = { workspace = true }
+direct-3d-11 = { workspace = true }
+direct-composition = { workspace = true }
+dxgi = { workspace = true }
+win32-gui = { workspace = true }
+windows = { workspace = true, features = ["docs"] }
+
+[workspace]
+members = [
+    "crates/cwstr",
+    "crates/direct-2d",
+    "crates/direct-3d",
+    "crates/direct-3d-11",
+    "crates/direct-composition",
+    "crates/dxgi",
+    "crates/win32-gui",
+]
+
+[workspace.dependencies]
+atl-thunk = "*"
+bitflags = "*"
+cwstr = { path = "crates/cwstr" }
+direct-2d = { path = "crates/direct-2d" }
+direct-3d = { path = "crates/direct-3d" }
+direct-3d-11 = { path = "crates/direct-3d-11" }
+direct-composition = { path = "crates/direct-composition" }
+dxgi = { path = "crates/dxgi" }
+fn-traits = "*"
+raw-window-handle = "*"
+scopeguard = "*"
+stable_deref_trait = "*"
+win32-gui = { path = "crates/win32-gui" }
+windows = "*"
+windows-core = "*"

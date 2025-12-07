@@ -1,0 +1,7 @@
+[package]
+edition = "2024"
+name = "cwstr"
+version = "0.1.0"
+
+[dependencies]
+windows-core = { workspace = true }

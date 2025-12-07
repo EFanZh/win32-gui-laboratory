@@ -1,0 +1,22 @@
+[package]
+edition = "2024"
+name = "win32-gui"
+version = "0.1.0"
+
+[dependencies]
+atl-thunk = { workspace = true }
+bitflags = { workspace = true }
+cwstr = { workspace = true }
+fn-traits = { workspace = true }
+raw-window-handle = { workspace = true }
+scopeguard = { workspace = true }
+stable_deref_trait = { workspace = true }
+windows = { workspace = true, features = [
+    "System",
+    "UI_Composition_Desktop",
+    "Win32_Graphics_Gdi",
+    "Win32_System_LibraryLoader",
+    "Win32_System_SystemServices",
+    "Win32_System_WinRT_Composition",
+    "Win32_UI_WindowsAndMessaging",
+] }
